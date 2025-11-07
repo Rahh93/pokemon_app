@@ -1,0 +1,1 @@
+ /Users/kuba/Desktop/pokemon_app-1/.dart_tool/flutter_build/b76f6d8f569f27ec38f477b645cec371/native_assets.yaml: 
